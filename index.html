@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===================================================
+       INDEX.HTML — Phishing Detector
+       The main page structure for our phishing scanner.
+       =================================================== -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catch Me If You Can — Phishing Detector</title>
+
+  <!-- Link our stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== Main Card Container ========== -->
+  <div class="card">
+
+    <!-- Shield emoji as a visual icon -->
+    <span class="shield-icon">🛡️</span>
+
+    <!-- Title -->
+    <h1>Catch Me If You Can</h1>
+    <p class="subtitle">Real-Time Phishing Attack Detection</p>
+
+    <!-- Input area — user pastes a URL or email text here -->
+    <textarea
+      id="inputText"
+      placeholder="Paste a suspicious URL or email text here…"
+    ></textarea>
+
+    <!-- Scan button — triggers the detection logic -->
+    <button class="scan-btn" id="scanBtn">🔍 Scan Now</button>
+
+    <!-- Result box — hidden until the user clicks Scan -->
+    <div class="result-box" id="resultBox">
+
+      <!-- Threat score number (0–100) -->
+      <div class="score-display" id="scoreDisplay">0</div>
+      <div class="score-label">Threat Score</div>
+
+      <!-- Safe or Phishing message -->
+      <div class="status-message" id="statusMessage"></div>
+
+      <!-- Breakdown of which rules triggered -->
+      <div class="breakdown" id="breakdown"></div>
+    </div>
+
+  </div>
+
+  <!-- Link our JavaScript file (at the bottom so the DOM loads first) -->
+  <script src="script.js"></script>
+</body>
+</html>
